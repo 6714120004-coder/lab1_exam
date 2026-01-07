@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Country Info Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="app">
+
+    <header class="app-header">
+        <h1>🌍 Country you can Finder</h1>
+        <p>ค้นหาข้อมูลประเทศจาก REST Countries API</p>
+    </header>
+
+    <section class="controls">
+        <input type="text" id="searchInput" placeholder="🔍 Search country name">
+        <select id="countrySelect">
+            <option value="">🌐 Select a country</option>
+        </select>
+    </section>
+
+
+
+    
+<section id="landing">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Explore the World</h1>
+      <p>Discover cultures, food, cities and travel experiences</p>
+    </div>
+  </div>
+
+  <div class="popular">
+    <h2>Popular Travel Cities</h2>
+
+    <div class="city-grid">
+      <div class="city-card" onclick="fetchCountry('Japan')">
+        <img src="https://images.unsplash.com/photo-1549693578-d683be217e58">
+        <span>Tokyo, Japan</span>
+      </div>
+
+      <div class="city-card" onclick="fetchCountry('Thailand')">
+        <img src="https://www.thecontinenthotel.com/wp-content/uploads/2024/04/Travel.Kapook-Wat-pra-kaew.webp">
+        <span>Bangkok, Thailand</span>
+      </div>
+
+      <div class="city-card" onclick="fetchCountry('France')">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+        <span>Paris, France</span>
+      </div>
+
+      <div class="city-card" onclick="fetchCountry('Italy')">
+        <img src="https://thaifly.com/image/catalog/Blog-TF/Europe/italy/41-Rome.webp">
+        <span>Rome, Italy</span>
+      </div>
+
+      <div class="city-card" onclick="fetchCountry('South Korea')">
+        <img src="https://www.ktc.co.th/pub/media/Article/07/ktc_Bukchon.webp">
+        <span>Seoul, Korea</span>
+      </div>
+
+      <div class="city-card" onclick="fetchCountry('United States')">
+        <img src="https://www.charnveeresortkhaoyai.com/wp-content/uploads/2023/12/Rancho-Nov14-10-scaled.jpg">
+        <span>Washington D.C., USA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section id="result"></section>
+    <section id="tourism"></section>
+
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
